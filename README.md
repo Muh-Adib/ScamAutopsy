@@ -14,7 +14,7 @@ Open `http://localhost:3000`. Enter a Token Factory API token and model ID in th
 
 ## Deploy
 
-This repository includes a Render Blueprint. Connect the GitHub repository in Render and deploy `render.yaml`. The service serves the built app and API from one Node process. The resulting `https://*.onrender.com` URL can be used as the public demo URL. Free services may sleep when idle.
+This repository includes a Vercel configuration. Import it from GitHub as a personal Hobby project. Vercel serves the built app and runs the Express API as a serverless function. The resulting HTTPS Vercel URL can be used as the public demo URL.
 
 ## Fetch.ai agent
 
