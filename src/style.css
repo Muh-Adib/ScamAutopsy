@@ -5,3 +5,19 @@
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important}}
 .settings-panel{border:1px solid #26312c;background:#0c1210;padding:20px;margin-bottom:16px}.settings-panel>p{font-size:10px;color:#89958e;margin:8px 0 15px}.settings-fields{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:12px}.settings-fields label{display:flex;flex-direction:column;gap:7px;color:#9aa69e;font:9px 'DM Mono';letter-spacing:.3px}.settings-fields label span{color:#758078}.settings-fields input{height:38px;padding:0 10px;background:#080d0d;border:1px solid #303c35;color:#e4eae4;font:11px 'DM Sans';outline:none}.settings-fields input:focus{border-color:#8db96b}.settings-fields input::placeholder{color:#59665e}.settings-hint{margin-top:12px;color:#77847b;font-size:9px}.agent-btn{margin-top:14px;background:transparent;border:1px solid #536949;color:var(--mint);padding:10px 12px;display:flex;align-items:center;gap:9px;font-size:10px;cursor:pointer}.agent-btn:disabled{opacity:.45;cursor:not-allowed}.agent-output{margin-top:12px;padding:12px;border:1px solid #26312c;color:#bac5bd;font-size:10px}.agent-output pre{white-space:pre-wrap;overflow-wrap:anywhere;color:#93a49a;font:10px/1.5 'DM Mono'}
 @media(max-width:620px){.settings-fields{grid-template-columns:1fr}.settings-panel{padding:17px}}
+
+/* Keyboard access, clearer instructions, and touch-friendly controls. */
+:focus-visible{outline:3px solid #b5ec83;outline-offset:3px;border-radius:2px}
+.skip-link{position:fixed;z-index:20;top:8px;left:8px;padding:12px 16px;background:var(--mint);color:#102014;font-weight:700;transform:translateY(-150%)}
+.skip-link:focus{transform:translateY(0)}
+.nav a,.menu-toggle,.clear-btn,.sample-row,.agent-btn,.analyze-btn{min-height:44px}
+.settings-fields label{font-size:11px;color:#bac5bd}
+.settings-fields input{min-height:44px;font-size:14px}
+.settings-fields input:focus-visible,.input-panel textarea:focus-visible{outline:3px solid var(--mint);outline-offset:2px}
+.input-panel textarea{outline:2px solid transparent;outline-offset:2px}
+.settings-panel>p,.settings-hint,.privacy-note,.section-heading>p,.steps p,.signal-strip>p,.footer-copy{color:#aab5ad}
+.result-disclaimer{font-size:11px;color:#d3c3a9}
+.sample-row{min-height:48px}
+.menu-toggle{width:44px;height:44px;align-items:center;justify-content:center}
+.result-panel:focus{outline:3px solid var(--mint);outline-offset:4px}
+@media(max-width:620px){.nav a{min-height:44px;display:flex;align-items:center}.settings-fields label{font-size:12px}.settings-fields input{font-size:16px}}
