@@ -72,5 +72,5 @@ app.post('/api/agent-task', async (req, res) => {
   } catch { return res.status(502).json({ error: 'Fetch.ai agent timed out or is unreachable.' }); }
 });
 
-if (process.env.NODE_ENV === 'production') app.use(express.static(path.join(root, 'dist')));
+if (process.env.NODE_ENV === 'production') app.use(express.static(path.join(root, 'public')));
 app.listen(port, () => console.log(`ScamAutopsy API listening on ${port}`));
