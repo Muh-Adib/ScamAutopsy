@@ -1,0 +1,32 @@
+[package]
+name = "scamautopsy-api"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+http-body-util = "0.1"
+axum = "0.8"
+reqwest = { version = "0.12", default-features = false, features = ["json", "rustls-tls"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+tokio = { version = "1", features = ["macros", "net", "rt-multi-thread", "time"] }
+tower-http = { version = "0.6", features = ["fs"] }
+url = "2"
+vercel_runtime = "2"
+
+[[bin]]
+name = "analyze"
+path = "api/analyze.rs"
+
+[[bin]]
+name = "agent-task"
+path = "api/agent-task.rs"
+
+[[bin]]
+name = "scamautopsy-api"
+path = "src/main.rs"
+
+[profile.release]
+codegen-units = 1
+lto = "thin"
+opt-level = 3
